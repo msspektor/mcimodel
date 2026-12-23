@@ -2,7 +2,7 @@
 
 This project accompanies the manuscript:
 
-Kellen, D. & Spektor, M. S. (2026). On the Measurement of Person Perception: A Comment on Klein and Sherman (2025).
+Kellen, D. & Spektor, M. S. (2026). On the Measurement of Person Perception: A Comment on Klein and Sherman (2025). *PsyArXiv*. https://doi.org/10.31234/72fnm
 
 ## Structure
 
