@@ -17,4 +17,4 @@ Kellen, D. & Spektor, M. S. (2026). On the Measurement of Person Perception: A C
 ## Requirements
 - R with the packages `TreeBUGS` (requires JAGS) and `rtmpt`
 
-Correspondence should be sent to David Kellen (davekellen@gmail.com) or Mikhail Spektor (mikhail@spektor.ch)
+Correspondence should be sent to David Kellen (davekellen@gmail.com)
